@@ -1,14 +1,14 @@
 # hammurabi X online documentation
 
-- [installation instruction](./index/install.md)
+- [installation instruction](./install.md)
 
-- [version info](./index/version.md)
+- [version info](./version.md)
 
 - [design info]
 
 - [performance & precision report]
 
-- [author list](./index/author.md)
+- [author list](./author.md)
 
 ### about contribution:
 
@@ -28,5 +28,5 @@ $ git status
 
 - Please let us know if you would like to join us as a contributor or co-author in the [author list].
 
-- In terms of scientific suggestions or if you want to enrich the physical models or numerical algorithms, you are very welcomed to contact the [authors](./index/author.md) who are currently taking care of the development.
+- In terms of scientific suggestions or if you want to enrich the physical models or numerical algorithms, you are very welcomed to contact the [authors](./author.md) who are currently taking care of the development.
 
