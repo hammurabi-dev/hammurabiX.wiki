@@ -8,7 +8,7 @@
 
 ### main class list:
 
-- [Pipeline]
+- [Pipeline](https://github.com/hammurabi-dev/hammurabiX/wiki/pipeline)
 - [Integrator]
 - [Grid]
 - [Param]
