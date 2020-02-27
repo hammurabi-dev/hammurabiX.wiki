@@ -10,7 +10,7 @@
 
 - [Pipeline](https://github.com/hammurabi-dev/hammurabiX/wiki/pipeline)
 - [Integrator](https://github.com/hammurabi-dev/hammurabiX/wiki/integrator)
-- [Grid]
+- [Grid](https://github.com/hammurabi-dev/hammurabiX/wiki/grid)
 - [Param]
 
 - [Bfield]
