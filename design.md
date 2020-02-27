@@ -27,7 +27,7 @@
 - [Hamtype]
 - [Hamunits]
 
-- [Timer]
+- [Timer](https://github.com/hammurabi-dev/hammurabiX/wiki/timer)
 
 - [toolkit]
 
