@@ -219,13 +219,13 @@ const std::size_t & (target shell index)
 > The shell accumulation is implemented insided the ``write_grid`` function.
 Here we outline the algorithm:
 
-> 1. initialize output observable HEALPix maps with pre-defined output resolution
-2. begin iteration over the number of shells
-3. (inside shell iteration) initialize temporary observable maps with pre-defined simulation resolution
-4. (insided shell iteration) initialize LoS sampling information for the current shell by the ``assemble_shell_ref`` function
-5. (inside shell iteration) begin iteration over the number of pixels
-6. (inside pixel iteration) call ``radial_integration`` function (finish pixel iteration)
-7. (inside shell itration) interpolate temporary observable into output observable (finish shell iteration)
+> 1. initialize output observable HEALPix maps with pre-defined output resolution 
+> 2. begin iteration over the number of shells
+> 3. (inside shell iteration) initialize temporary observable maps with pre-defined simulation resolution
+> 4. (insided shell iteration) initialize LoS sampling information for the current shell by the ``assemble_shell_ref`` function
+> 5. (inside shell iteration) begin iteration over the number of pixels
+> 6. (inside pixel iteration) call ``radial_integration`` function (finish pixel iteration)
+> 7. (inside shell itration) interpolate temporary observable into output observable (finish shell iteration)
 
 - **radial integral**
 
@@ -233,11 +233,11 @@ Here we outline the algorithm:
 Here we outline the algorithm:
 
 > 1. initialize observables, all to zero. However, the Faraday depth and optical depth register the value accumulated from inner shells
-2. calculate the wavelength and the coefficient required for converting birghtness temperature into CMB temperature
-3. begin iteration over the radial distance
-4. (inside radial iteration) calculate the observable-centric and galactic-centric Cartesian coordinate position
-5. (inside radial iteration) retrieve the regular and random fields at the given position
-6. (inside radial iteration) calculate observables at the current radial bin, and accumullate them to the observables (finish radial itertion)
+> 2. calculate the wavelength and the coefficient required for converting birghtness temperature into CMB temperature
+> 3. begin iteration over the radial distance
+> 4. (inside radial iteration) calculate the observable-centric and galactic-centric Cartesian coordinate position
+> 5. (inside radial iteration) retrieve the regular and random fields at the given position
+> 6. (inside radial iteration) calculate observables at the current radial bin, and accumullate them to the observables (finish radial itertion)
 
 - **synchrotron intrinsic polarization angle**
 
