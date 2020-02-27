@@ -4,9 +4,9 @@
 
 - [version info](https://github.com/hammurabi-dev/hammurabiX/wiki/version)
 
-- [design info]
+- [design info](https://github.com/hammurabi-dev/hammurabiX/wiki/design)
 
-- [performance & precision report]
+- [performance & precision report](https://github.com/hammurabi-dev/hammurabiX/wiki/perf)
 
 - [author list](https://github.com/hammurabi-dev/hammurabiX/wiki/author)
 
