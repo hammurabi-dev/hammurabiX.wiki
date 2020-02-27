@@ -1,14 +1,14 @@
 # hammurabi X online documentation
 
-- [installation instruction]
+- [installation instruction](./index/install.md)
 
-- [version info]
+- [version info](./index/version.md)
 
 - [design info]
 
 - [performance & precision report]
 
-- [author list]
+- [author list](./index/author.md)
 
 ### about contribution:
 
@@ -24,7 +24,7 @@ this script will try to download some extra files (which is excluded from the gi
 ```
 $ git status
 ```
-(We acknowledge indentation scripts copied from the ``deal.II`` library.)
+(We acknowledge indentation scripts copied from the [deal.II](https://www.dealii.org/) library.)
 
 - Please let us know if you would like to join us as a contributor or co-author in the [author list].
 
