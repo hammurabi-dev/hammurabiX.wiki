@@ -243,13 +243,10 @@ Here we outline the algorithm:
 
 > The polarization angle is defined according to the `North-to-East` rule, i.e., the IAU convention.
 Independent from the definition of the direction of polarization angle, the intrinsic polarization of synchrotron emission is perpendicular to the local magnetic field (projected onto the LoS plane).
-Here we illustrate the relation with the figure below:
-
-> ![pa](https://github.com/hammurabi-dev/hammurabiX/wiki/b_decompose.png)
 
 - **synchrotron emissivity**
 
-> (you may want to read the following part by an external markdown viewer)
+(read the following part by external viewer or check the Appendix in [hammurabi X: Simulating Galactic Synchrotron Emission with Random Magnetic Fields](https://iopscience.iop.org/article/10.3847/1538-4365/ab72a2))
 
 > Here we derive in detail about how hammurabiX calculates the synchrotron emissivity.
 
