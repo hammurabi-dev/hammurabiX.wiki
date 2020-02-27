@@ -245,7 +245,7 @@ Here we outline the algorithm:
 Independent from the definition of the direction of polarization angle, the intrinsic polarization of synchrotron emission is perpendicular to the local magnetic field (projected onto the LoS plane).
 Here we illustrate the relation with the figure below:
 
-> ![pa](./b_decompose.png)
+> ![pa](https://github.com/hammurabi-dev/hammurabiX/wiki/b_decompose.png)
 
 - **synchrotron emissivity**
 
