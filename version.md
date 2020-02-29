@@ -4,10 +4,12 @@
 
 #### v.2.4.0
 - independent pixelization/sampling support
+- binary I/O support
 - optimized integrator
 
-#### v.2.3.1
+#### v.2.3.1.1
 - version for JOSS publication
+- update with HEALPix 3.60
 
 #### v.2.3.0
 - built-in vector handling module

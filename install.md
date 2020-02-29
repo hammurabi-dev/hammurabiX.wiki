@@ -86,11 +86,11 @@ to be specific, the hammurabi executable requires an XML parameter file as input
 ### python wrapper
 
 The python wrapper can be found at "<root path>/hampyx".
-You can use it as a module without installation like how we use it in the [tutorials](https://github.com/hammurabi-dev/hammurabiX/tree/master/tutorials).
-Or, you can install it by
+You can you can install it by
 ```
 $ python setup.py install
 ```
+since the wrapper is written in a single file, you can use it without installation.
 
 If you encounter "MKL FATAL ERROR: Cannot load neither libmkl_avx.so nor libmkl_def.so", try:
 ```
