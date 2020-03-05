@@ -1,4 +1,4 @@
-## hammurabi X design
+## hammurabi X structure design
 
 ### package dependencies:
 
@@ -11,11 +11,11 @@
 - [Pipeline](https://github.com/hammurabi-dev/hammurabiX/wiki/pipeline)
 - [Integrator](https://github.com/hammurabi-dev/hammurabiX/wiki/integrator)
 - [Grid](https://github.com/hammurabi-dev/hammurabiX/wiki/grid)
-- [Param]
+- [Param](https://github.com/hammurabi-dev/hammurabiX/wiki/param)
 
 - [Bfield](https://github.com/hammurabi-dev/hammurabiX/wiki/bfield)
 - [CREfield](https://github.com/hammurabi-dev/hammurabiX/wiki/crefield)
-- [TEfield]
+- [TEfield](https://github.com/hammurabi-dev/hammurabiX/wiki/tefield)
 
 ### supporting class/namespace list:
 
