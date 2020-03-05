@@ -2,11 +2,11 @@
 
 - [installation instruction](https://github.com/hammurabi-dev/hammurabiX/wiki/install)
 
-- [version info](https://github.com/hammurabi-dev/hammurabiX/wiki/version)
+- [version record](https://github.com/hammurabi-dev/hammurabiX/wiki/version)
 
-- [design info](https://github.com/hammurabi-dev/hammurabiX/wiki/design)
+- [structure design](https://github.com/hammurabi-dev/hammurabiX/wiki/design)
 
-- [performance & precision report](https://github.com/hammurabi-dev/hammurabiX/wiki/perf)
+- [performance & precision](https://github.com/hammurabi-dev/hammurabiX/wiki/perf)
 
 - [author list](https://github.com/hammurabi-dev/hammurabiX/wiki/author)
 
