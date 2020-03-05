@@ -88,15 +88,13 @@ to be specific, the hammurabi executable requires an XML parameter file as input
 The python wrapper can be found at "<root path>/hampyx".
 You can you can install it by
 ```
-$ python setup.py install
+$ python3 setup.py install
+```
+or
+```
+$ pip3 install .
 ```
 since the wrapper is written in a single file, you can use it without installation.
-
-If you encounter "MKL FATAL ERROR: Cannot load neither libmkl_avx.so nor libmkl_def.so", try:
-```
-export LD_PRELOAD="/path/to/libmkl_core.so:/path/to/libmkl_sequential.so"
-```
-This problem may happen in python-C++ routine.
 
 ### installation with docker image
 
