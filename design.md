@@ -13,7 +13,7 @@
 - [Grid](https://github.com/hammurabi-dev/hammurabiX/wiki/grid)
 - [Param]
 
-- [Bfield]
+- [Bfield](https://github.com/hammurabi-dev/hammurabiX/wiki/bfield)
 - [CREfield]
 - [TEfield]
 
