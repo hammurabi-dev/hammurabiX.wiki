@@ -19,17 +19,11 @@
 
 ### supporting class/namespace list:
 
-- [Hamdis]
-- [Hamvec]
-- [Hamp]
-- [Hamio]
-- [Hamsk]
-- [Hamtype]
-- [Hamunits]
+- [hamdis support](https://github.com/hammurabi-dev/hamdis)
 
 - [Timer](https://github.com/hammurabi-dev/hammurabiX/wiki/timer)
 
-- [toolkit]
+- [toolkit](https://github.com/hammurabi-dev/hammurabiX/blob/master/include/toolkit.h)
 
 ### Python wrapper:
 
