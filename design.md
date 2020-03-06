@@ -27,4 +27,4 @@
 
 ### Python wrapper:
 
-- [Hampyx]
+- [Hampyx](https://github.com/hammurabi-dev/hammurabiX/wiki/hampyx)
