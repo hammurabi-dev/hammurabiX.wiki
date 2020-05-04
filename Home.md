@@ -10,6 +10,10 @@
 
 - [author list](https://github.com/hammurabi-dev/hammurabiX/wiki/author)
 
+### to customization:
+
+- [modification isntructions](https://github.com/hammurabi-dev/hammurabiX/wiki/mod)
+
 ### about contribution:
 
 We welcome contributions to the source code and documentation from all, with simple rules:
