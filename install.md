@@ -8,7 +8,7 @@ are required for a full installation,
 for users who do not want to be bothered with debugging or further modification/development, 
 the minimal external libraries are GSL and FFTW3.
 
-> We are currently using FFTW3 version 3.3.8. 
+> We are currently using FFTW3 version 3.3.8, and please configure with `--enable-shared --enable-openmp --enable-threads`.
 But we are catching with the latest update of all dependencies as much as possible, 
 so for a more specific version instruction please read also the 
 [Travis CI configuration](https://github.com/hammurabi-dev/hammurabiX/blob/master/.travis.yml).
@@ -18,8 +18,11 @@ so for a more specific version instruction please read also the
 The GSL is usually considered as one of the most important standard scientific computing libraries.
 In hammurabi X we need GSL library mainly for computing special functions, e.g., the synchrotron and gamma functions.
 The FFTW library is used for carrying out fast Fourier transforms in generating random fields according to their power spectra.
-The Google Test library is used for testing and debugging the package which is not required for pure users, 
-while for programmers it needs no further introduction.
+The Google Test library is used for testing and debugging the package which is not mandatory,
+we can turn off the ENABLE_TESTING flag in the CMake lists file to avoid installing Google Test, 
+with the cost that "make test" will not be available.
+A tip for installing packages required by hammurabi, please check the commands recorded in the Dockerfile,
+you may find very useful hints for preparing the packages in your computing environment.
 
 ### Installation with Source
 
