@@ -22,7 +22,7 @@ The Google Test library is used for testing and debugging the package which is n
 we can turn off the ENABLE_TESTING flag in the CMake lists file to avoid installing Google Test, 
 with the cost that "make test" will not be available.
 A tip for installing packages required by hammurabi, please check the commands recorded in the Dockerfile,
-you may find very useful hints for preparing the packages in your computing environment.
+you may find very useful hints for preparing the packages in your computing environment.  Notes for MacOS:  pkg-config may not be present by default and need to be installed;  the CMakeLists.txt may set path variables with environment variables like $HOME in them, which may not work, so change to real paths.
 
 ### Installation with Source
 
