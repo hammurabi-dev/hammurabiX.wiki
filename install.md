@@ -103,3 +103,13 @@ since the wrapper is written in a single file, you can use it without installati
 
 The docker image is convenient for making fast and light-weighted productions with hammurabiX,
 you can build directly with Dockerfile provided along with the source.
+
+### installation in macOS
+
+Here we list some troubles we found:
+
+- Not able to find pkg-config.
+> Can be installed by conda.
+
+- $HOME doesn't work in CMake FIND_LIBRARY.
+> Use absolute root path to libraries.
