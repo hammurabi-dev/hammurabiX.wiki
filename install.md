@@ -7,6 +7,7 @@ where [GSL](https://www.gnu.org/software/gsl/),
 are required for a full installation, 
 for users who do not want to be bothered with debugging or further modification/development, 
 the minimal external libraries are GSL and FFTW3.
+**Before compiling hammurabi X, Please check the LD_LIBRARY_PATH to ensure that the libraries mentioned above are registered in the environment**
 
 > We are currently using FFTW3 version 3.3.8, and please configure with `--enable-shared --enable-openmp --enable-threads`.
 But we are catching with the latest update of all dependencies as much as possible, 
