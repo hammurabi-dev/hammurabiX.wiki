@@ -11,3 +11,13 @@ We, the hammurabi development team, acknowledge the technical contribution from 
 - Jiaxin Wang
 - Theo Steininger
 - Joe Taylor
+- Ashley Stock
+- Luiz Felippe S. Rodrigues
+
+We also aknowledge the contribution from
+
+- Andrea Zonca
+- Dan Foreman-Mackey
+- Duncan Watts
+
+during reviewing our JOSS publication.
